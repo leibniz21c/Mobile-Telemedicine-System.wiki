@@ -1,3 +1,0 @@
-# HomeMedic Developer Documents
----
-Planning
